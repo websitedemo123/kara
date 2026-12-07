@@ -41,7 +41,7 @@ export const PRODUCTS: Product[] = [
     thermalRating: '-10°C to +8°C',
     price: 6800,
     statusText: 'Limited Run',
-    image: '/src/assets/images/hero_winter_wool_overcoat_1796661388669.jpg',
+    image: 'src/assets/images/hero_winter_wool_overcoat_1796661388669.jpg',
     alt: 'Double-breasted charcoal virgin wool overcoat layered over cream knitwear in winter light',
     description:
       'Cut with generous drop shoulders for effortless layering over winter knitwear. Tailored from dense 680 gsm brushed virgin wool with a breathable cupro lining and deep welt hand-warmer pockets.',
@@ -68,7 +68,7 @@ export const PRODUCTS: Product[] = [
     thermalRating: '-20°C to +4°C',
     price: 5900,
     statusText: 'In Stock',
-    image: '/src/assets/images/product_down_puffer_jacket_1796661389726.jpg',
+    image: 'src/assets/images/product_down_puffer_jacket_1796661389726.jpg',
     alt: 'Matte obsidian technical 800-fill winter down puffer jacket with high storm collar',
     description:
       'Engineered for chilly northern highways and foggy Dhaka mornings with RDS-certified 800-fill down, waterproof chest zips, internal storm cuffs, and a matte DWR-coated shell.',
@@ -95,7 +95,7 @@ export const PRODUCTS: Product[] = [
     thermalRating: '-5°C to +14°C',
     price: 2650,
     statusText: 'In Stock',
-    image: '/src/assets/images/product_merino_turtleneck_1796661388699.jpg',
+    image: 'src/assets/images/product_merino_turtleneck_1796661388699.jpg',
     alt: 'Heavyweight ribbed merino wool turtleneck sweater in heather stone grey',
     description:
       'Knitted on a 5-gauge flat-bed machine from itch-free extra-fine merino wool. Features a structured fold-over roll neck and raglan sleeves that keep their shape all winter.',
@@ -122,7 +122,7 @@ export const PRODUCTS: Product[] = [
     thermalRating: '0°C to +16°C',
     price: 3450,
     statusText: 'In Stock',
-    image: '/src/assets/images/product_cashmere_cardigan_1796661390667.jpg',
+    image: 'src/assets/images/product_cashmere_cardigan_1796661390667.jpg',
     alt: 'Brushed deep slate blue-grey alpaca and cashmere button-up cardigan with horn buttons',
     description:
       'Lofty brushed knit blending soft alpaca with fine cashmere for warmth without heavy bulk. Finished with smoked dark horn buttons for crisp indoor and evening layering.',
@@ -149,7 +149,7 @@ export const PRODUCTS: Product[] = [
     thermalRating: '-5°C to +15°C',
     price: 2950,
     statusText: 'In Stock',
-    image: '/src/assets/images/product_pleated_wool_trousers_1796661390766.jpg',
+    image: 'src/assets/images/product_pleated_wool_trousers_1796661390766.jpg',
     alt: 'Tailored wide-leg double-pleated charcoal wool flannel winter trousers',
     description:
       'Double front pleats and a relaxed tailored drape crafted from warm 410 gsm brushed wool flannel. Half-lined to the knee in smooth viscose for effortless winter movement.',
@@ -176,7 +176,7 @@ export const PRODUCTS: Product[] = [
     thermalRating: '-15°C to +10°C',
     price: 1850,
     statusText: 'Limited Run',
-    image: '/src/assets/images/product_winter_scarf_beanie_1796661391103.jpg',
+    image: 'src/assets/images/product_winter_scarf_beanie_1796661391103.jpg',
     alt: 'Deep midnight navy brushed cashmere fringed scarf and ribbed merino wool knit beanie',
     description:
       'Two cold-weather essentials paired together: a generous 195 cm brushed cashmere fringed scarf alongside a double-cuffed ribbed merino watchman beanie.',
@@ -219,7 +219,7 @@ export const SAMPLE_ORDERS: OrderRecord[] = [
         name: 'Heavyweight Ribbed Merino Turtleneck',
         sku: 'KW-204',
         price: 2650,
-        image: '/src/assets/images/product_merino_turtleneck_1796661388699.jpg',
+        image: 'src/assets/images/product_merino_turtleneck_1796661388699.jpg',
         quantity: 1,
       },
     ],
