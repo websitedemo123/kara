@@ -1,0 +1,6 @@
+{
+  "name": "KĀRA — Architectural Home & Objects",
+  "description": "Curated minimalist furniture, architectural lighting, ceramics, and milled desk objects designed for quiet living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
